@@ -3,8 +3,8 @@ module github.com/MarkRosemaker/yaml
 go 1.27
 
 require (
-	github.com/MarkRosemaker/json2yaml v0.0.0-20261204161427-cf0ccbe8a6a1
-	github.com/MarkRosemaker/yaml2json v0.0.0-20261204161427-500b828157d3
+	github.com/MarkRosemaker/json2yaml v0.0.0-20261208230330-a7df0e008175
+	github.com/MarkRosemaker/yaml2json v0.0.0-20261208230330-4cf6faaa1cd0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
