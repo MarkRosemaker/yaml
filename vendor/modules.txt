@@ -1,7 +1,7 @@
-# github.com/MarkRosemaker/json2yaml v0.0.0-20261216170439-dc28c34ad9ab
+# github.com/MarkRosemaker/json2yaml v0.0.0-20261216203518-280c0ae5fec1
 ## explicit; go 1.27
 github.com/MarkRosemaker/json2yaml
-# github.com/MarkRosemaker/yaml2json v0.0.0-20261216170440-88a6d81891a4
+# github.com/MarkRosemaker/yaml2json v0.0.0-20261216203518-b80f2bfb49a3
 ## explicit; go 1.27
 github.com/MarkRosemaker/yaml2json
 # github.com/kr/text v0.2.0
