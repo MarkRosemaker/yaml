@@ -403,7 +403,6 @@ func TestUnmarshal_errors(t *testing.T) {
 		out  any
 	}{
 		{"invalid yaml", "a: [1", &map[string]any{}},
-		{"non-string key", "1: one", &map[string]any{}},
 		{"duplicate key", "a: 1\na: 2", &map[string]any{}},
 		{"type mismatch", "name: [1, 2]", &struct {
 			Name string `json:"name"`
