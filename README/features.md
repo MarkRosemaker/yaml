@@ -2,3 +2,5 @@
 - Unmarshal YAML to Go structs
 - Support for JSON v2 options
 - Strings that would read back as another type, such as `"true"` or `"42"`, are quoted, so a round trip keeps them strings
+- Text of several lines is written as a block, which stays readable; where YAML could not read the block back, it is quoted
+- Reads JSON too, as JSON is YAML
