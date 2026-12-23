@@ -448,3 +448,43 @@ func TestUnmarshalRead(t *testing.T) {
 		t.Fatalf("got %v, want %v", err, errRead)
 	}
 }
+
+// Text of several lines reads back the same, whatever its first line starts with.
+func TestMarshal_multilineRoundTrip(t *testing.T) {
+	for _, first := range []string{"", " ", "  indented", "\t", "\tindented", "\u2028", "plain", "# no comment", "- no item"} {
+		for _, rest := range []string{"\n", "\n\n", "\nmore", "\n  more\n", "\n\n- more"} {
+			s := first + rest
+
+			for name, in := range map[string]any{
+				"alone":    s,
+				"in list":  []any{s, "x"},
+				"as value": map[string]any{"k": s},
+				"as key":   map[string]any{s: "x"},
+			} {
+				b, err := yaml.Marshal(in)
+				if err != nil {
+					t.Fatalf("%q %s: %v", s, name, err)
+				}
+
+				var got any
+				if err := yaml.Unmarshal(b, &got); err != nil {
+					t.Errorf("%q %s: %v in\n%s", s, name, err, b)
+				} else if !reflect.DeepEqual(got, in) {
+					t.Errorf("%q %s: got %#v from\n%s", s, name, got, b)
+				}
+			}
+		}
+	}
+}
+
+// Only the first of several documents is read.
+func TestUnmarshal_documents(t *testing.T) {
+	got := map[string]int{}
+	if err := yaml.Unmarshal([]byte("a: 1\n---\nb: 2\n"), &got); err != nil {
+		t.Fatal(err)
+	}
+
+	if want := map[string]int{"a": 1}; !maps.Equal(got, want) {
+		t.Fatalf("got %v, want %v", got, want)
+	}
+}
