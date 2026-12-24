@@ -1,7 +1,7 @@
-github.com/MarkRosemaker/json2yaml v0.0.0-20261224170349-08f55746f34f h1:r8+sUsEU0ZHLVLwgUa3AvcMvXKRA0EPrPt/hP0BsDGQ=
-github.com/MarkRosemaker/json2yaml v0.0.0-20261224170349-08f55746f34f/go.mod h1:eUwIjjooIESK1Ymw4bbMdSDF6feAblyZjxyoo5o/W6U=
-github.com/MarkRosemaker/yaml2json v0.0.0-20261224170350-449d005af9ee h1:uhcS9wWUs184oJnljg8KVsskd4+wrsgUCeaTUALzf+I=
-github.com/MarkRosemaker/yaml2json v0.0.0-20261224170350-449d005af9ee/go.mod h1:DxNA9SDFrzw+RHsnxjIxjUzHy0I4+3hZg7R13u3SBvE=
+github.com/MarkRosemaker/json2yaml v0.0.0-20261224224856-bd8904c127c8 h1:B5eVaK06c4uejfvEdVKjYgqhdpOeoFtzx12igk24Ybw=
+github.com/MarkRosemaker/json2yaml v0.0.0-20261224224856-bd8904c127c8/go.mod h1:eUwIjjooIESK1Ymw4bbMdSDF6feAblyZjxyoo5o/W6U=
+github.com/MarkRosemaker/yaml2json v0.0.0-20261224224859-eb1beb6e7635 h1:0x+fsiluQsNJP1jfE66deCSoWg4UcEurUflkToel6Ag=
+github.com/MarkRosemaker/yaml2json v0.0.0-20261224224859-eb1beb6e7635/go.mod h1:DxNA9SDFrzw+RHsnxjIxjUzHy0I4+3hZg7R13u3SBvE=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/kr/pretty v0.3.1 h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=
 github.com/kr/pretty v0.3.1/go.mod h1:hoEshYVHaxMs3cyo3Yncou5ZscifuDolrwPKZanG3xk=
